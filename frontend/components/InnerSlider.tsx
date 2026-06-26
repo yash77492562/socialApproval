@@ -267,6 +267,7 @@ function ReelSlide({ video, isActive }: ReelSlideProps) {
       <img
         src={isActive ? video.thumbnailUrl : undefined}
         alt=""
+        loading="lazy"
         draggable={false}
         className={[
           'absolute inset-0 w-full h-full object-cover pointer-events-none',
@@ -292,6 +293,7 @@ function ReelSlide({ video, isActive }: ReelSlideProps) {
         onClick={handleTap}
         className="absolute inset-0 w-full h-full object-cover cursor-pointer"
       />
+      {/* loading="lazy" equivalent for video is preload="none" above */}
 
       {/* Spinner — only shown while active slide is buffering */}
       {isBuffering && isActive && (

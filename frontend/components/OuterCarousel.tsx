@@ -143,6 +143,7 @@ function ReelCard({ video, isActive, onClick }: ReelCardProps) {
       <img
         src={inView ? video.thumbnailUrl : undefined}
         alt={video.title}
+        loading="lazy"
         draggable={false}
         className="absolute inset-0 w-full h-full object-cover"
       />

@@ -245,6 +245,7 @@ export function FullView({ isOpen, onClose, type, url, title, emoji, initialInde
                           src={imgUrl}
                           alt={`Thumbnail ${idx + 1}`}
                           fill
+                          loading="lazy"
                           className="object-contain"
                         />
                       </button>
